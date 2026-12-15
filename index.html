@@ -62,6 +62,10 @@
   .chip{font-size:12px;border:1px solid var(--line);padding:3px 9px;border-radius:6px;color:var(--text)}
   .card a.link{font-size:14px;font-weight:600;color:var(--accent);text-decoration:none}
   .card a.link:hover{text-decoration:underline}
+  .card .links{display:flex;gap:18px;flex-wrap:wrap}
+  .card.live{border-color:rgba(59,130,246,.45)}
+  .live-badge{font-size:12px;color:#22c55e;background:rgba(34,197,94,.12);padding:3px 10px;border-radius:99px;white-space:nowrap}
+  .subt{font-family:"Space Grotesk";font-size:18px;margin:34px 0 14px;color:var(--muted)}
   .priv{font-size:14px;font-weight:600;color:var(--muted)}
 
   .stack{display:flex;flex-wrap:wrap;gap:10px}
@@ -122,6 +126,51 @@
 <section id="proyectos"><div class="wrap">
   <h2>Proyectos</h2>
   <p class="sub">Sistemas completos, con datos de demostración y documentación para instalarlos.</p>
+  <h3 class="subt">Con demo en línea · Sistema de cubicación y moldajes</h3>
+  <div class="grid">
+
+    <article class="card live">
+      <div class="top"><h3>API Cubicación y Moldajes</h3><span class="live-badge">● En línea</span></div>
+      <p>API REST para cubicar elementos de hormigón armado, calcular moldaje y presupuestar obras. Nace de mis años en obra.</p>
+      <ul>
+        <li>Losas, muros, pilares, vigas y fundaciones con fórmulas verificadas a mano</li>
+        <li>Autenticación JWT: cada usuario ve solo sus obras</li>
+        <li>Resumen por obra con desperdicio y presupuesto en CLP</li>
+        <li>Documentación Swagger, 19 tests y despliegue en Render</li>
+      </ul>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Django REST Framework</span><span class="chip">JWT</span><span class="chip">Render</span><span class="chip">GitHub Actions</span></div>
+      <div class="links"><a class="link" href="https://api-cubicacion-moldajes.onrender.com/api/docs/" target="_blank" rel="noopener">Probar la API →</a><a class="link" href="https://github.com/THEAce-17/api-cubicacion-moldajes" target="_blank" rel="noopener">Ver código →</a></div>
+    </article>
+
+    <article class="card live">
+      <div class="top"><h3>Panel de Obras</h3><span class="live-badge">● En línea</span></div>
+      <p>Frontend en React que consume la API: el sistema completo funcionando de punta a punta.</p>
+      <ul>
+        <li>Inicio de sesión y registro con renovación automática del token</li>
+        <li>Crear, editar y eliminar obras y elementos</li>
+        <li>Presupuesto calculado por la API en tiempo real</li>
+        <li>15 tests con Vitest y publicación automática en GitHub Pages</li>
+      </ul>
+      <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">React Router</span><span class="chip">Vitest</span></div>
+      <div class="links"><a class="link" href="https://theace-17.github.io/panel-obras-react/" target="_blank" rel="noopener">Abrir demo →</a><a class="link" href="https://github.com/THEAce-17/panel-obras-react" target="_blank" rel="noopener">Ver código →</a></div>
+    </article>
+
+    <article class="card live">
+      <div class="top"><h3>Calculadora de Cubicación</h3><span class="live-badge">● En línea</span></div>
+      <p>App web para cubicar en terreno desde el celular, sin instalar nada ni depender de un servidor.</p>
+      <ul>
+        <li>Vista previa en vivo de hormigón (m³) y moldaje (m²)</li>
+        <li>Exporta el presupuesto a PDF y a Excel con fórmulas</li>
+        <li>Guardado automático en el navegador</li>
+        <li>Tests de las fórmulas con Node y GitHub Actions</li>
+      </ul>
+      <div class="chips"><span class="chip">JavaScript</span><span class="chip">HTML y CSS</span><span class="chip">jsPDF</span><span class="chip">SheetJS</span></div>
+      <div class="links"><a class="link" href="https://theace-17.github.io/calculadora-cubicacion/" target="_blank" rel="noopener">Abrir demo →</a><a class="link" href="https://github.com/THEAce-17/calculadora-cubicacion" target="_blank" rel="noopener">Ver código →</a></div>
+    </article>
+
+  </div>
+
+  <h3 class="subt">Para clientes y estudios</h3>
   <div class="grid">
 
     <article class="card">
@@ -173,7 +222,7 @@
         <li>APK compilado automáticamente con GitHub Actions</li>
       </ul>
       <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">just_audio</span><span class="chip">GitHub Actions</span></div>
-      <a class="link" href="https://github.com/THEAce-17/mi-reproductor" target="_blank" rel="noopener">Ver código →</a>
+      <span class="priv">🔒 Código privado · demo a pedido</span>
     </article>
 
   </div>
@@ -185,8 +234,8 @@
   <div class="stack">
     <span>Python</span><span>Django</span><span>Django REST Framework</span><span>PHP</span>
     <span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Flutter</span><span>Dart</span>
-    <span>JavaScript</span><span>HTML y CSS</span><span>Docker</span><span>Git y GitHub</span>
-    <span>GitHub Actions</span><span>Scrum</span>
+    <span>JavaScript</span><span>React</span><span>Vite</span><span>HTML y CSS</span><span>Docker</span><span>Git y GitHub</span>
+    <span>GitHub Actions</span><span>Render</span><span>JWT</span><span>Scrum</span>
   </div>
 </div></section>
 
@@ -194,7 +243,8 @@
   <h2>¿Tienes un negocio que necesita software?</h2>
   <p class="sub">Inventario, ventas, control de producción o una app a medida. Conversemos.</p>
   <div class="btns">
-    <a class="btn p" href="https://github.com/THEAce-17" target="_blank" rel="noopener">Escríbeme por GitHub</a>
+    <a class="btn p" href="mailto:jairocontreras40@gmail.com">Escríbeme: jairocontreras40@gmail.com</a>
+    <a class="btn s" href="https://github.com/THEAce-17" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></section>
 
